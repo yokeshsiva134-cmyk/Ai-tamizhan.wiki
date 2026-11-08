@@ -1,0 +1,1 @@
+Limited photo editing and unlimited photos editing just ₹50rupees and free unlimited text messages 
